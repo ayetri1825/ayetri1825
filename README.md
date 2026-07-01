@@ -1,16 +1,16 @@
-## Hi there 👋
-
-<!--
-**ayetri1825/ayetri1825** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm Ayetri Sardar 👋
+🎓 BCA Graduate
+📊 Aspiring Data Analyst
+## 👩‍💻 Skills
+- SQL
+- Excel
+- Power BI
+- Git & GitHub
+## 🌱 Currently Learning
+- Data Analytics
+- Machine Learning
+## 📜 Certifications
+- CodSoft C++ Internship
+- Pinnacle Labs Python Internship
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/ayetri-sardar-a9a76a282
